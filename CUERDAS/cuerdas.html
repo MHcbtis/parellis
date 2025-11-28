@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="../MEDIA/LOGO.png">
+    <script src="../JAVASCRIPT/script.js"></script>
+    <title>CUERDAS</title>
+</head>
+<body>
+    <!-- HEADER DE LA PAGINA -->
+    <header>
+        <div class="HEADER-LOGO">
+            <a href="../index.html">
+                <img src="../MEDIA/LOGO.png" alt="LOGO" class="LOGO">
+            </a>
+        </div>
+        <div class="HEADER-TEXT">
+            <H1>PARELLIS</H1>
+            <P>TIENDA DE INSTRUMENTOS MUSICALES</P>
+        </div>
+    </header>
+
+    <button class="BTN-MENU" onclick="toggleMenu()">☰ MENÚ</button>    
+    
+    <nav id = "menu-principal">
+        <li><a href="../index.html">INICIO</a></li>
+        <li><a href="../CUERDAS/cuerdas.html">CUERDAS</a></li>
+        <li><a href="../ALIENTOS/alientos.html">ALIENTOS</a></li>
+        <li><a href="../TECLADOS/teclados.html">TECLADOS</a></li>
+        <li><a href="../PERCUSIONES/percusiones.html">PERCUSIONES</a></li>
+        <li><a href="../ARTISTAS/artistas.html">ARTISTAS</a></li>
+        <a href="../CARRITO/carrito.html">
+            <img src="../MEDIA/ICONS/CARRITO.png" alt="CARRITO" class="ICONO">
+        </a>
+    </nav>
+    <!-- MAIN DE LA PAGINA -->
+    <main>
+        <section class="CONTENIDO">
+            <section class="CONTENIDO-INTRO">
+                <h2 class="typing-text">CUERDAS DESTACADAS</h2>
+                <p>Explora nuestra selección de instrumentos de cuerda, desde guitarras clásicas hasta violines elegantes, ideales para músicos de todos los niveles.</p>
+            </section>
+            <figure>
+                <img src="../MEDIA/index/CUERDAS.jpg" alt="INSTRUMENTOS DE CUERDAS" class="IMAGEN-DESTACADA">
+                <h2 class="TEXTO-DESTACADA">CUERDAS</h2>
+            </figure>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>Guitarra fender stratocaster Hss</h1>
+                        <img src="../MEDIA/cuerdas/Fender HSS.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 24,350</p>
+                    <button onclick="agregarAlCarrito(101)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Clavijero fender tipo locking</p>
+                        <p>Mastil de maple tostado</p>
+                        <p>Pastillas fender standard 2018</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Gibson les paul</h1>
+                        <img src="../MEDIA/cuerdas/Gibson les paul.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 58,950</p>
+                    <button onclick="agregarAlCarrito(102)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Mastil recortado de 22 trastes</p>
+                        <p>Perilla de treble boost incorporada</p>
+                        <p>Puente tune o matic de grafito</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Guitarra acustica Taylor Mg300</h1>
+                        <img src="../MEDIA/cuerdas/Guitarra acustica Taylor gs mini.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 25,500</p>
+                    <button onclick="agregarAlCarrito(103)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera de arce flameado</p>
+                        <p>Escala de 20 trastes </p>
+                        <p>Cejilla de grafito</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Bajo Fender player bass</h1>
+                        <img src="../MEDIA/cuerdas/Fender precission bass.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 15,000</p>
+                    <button onclick="agregarAlCarrito(104)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Escala recortada de 20 trastes</p>
+                        <p>Pastillas noisless</p>
+                        <p>Interruptor fuera de fase</p>
+                    </details>
+                </article>
+            </section>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>Violin Amati</h1>
+                        <img src="../MEDIA/cuerdas/Violin .jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 30,000</p>
+                    <button onclick="agregarAlCarrito(105)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Clavijeros de alta gama</p>
+                        <p>Microafinadores de Acero inoxidable</p>
+                        <p>Mastil suavizado</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Bajo acustico Bamboo</h1>
+                        <img src="../MEDIA/cuerdas/Bajo acustico Bamboo.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 7,500</p>
+                    <button onclick="agregarAlCarrito(106)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera de palo de rosa en mastil</p>
+                        <p>Incluye estuche semi riigido</p>
+                        <p>Cuerdas nuevas marca daddario</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Contrabajo scott cao</h1>
+                        <img src="../MEDIA/cuerdas/Contrabajo.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 47,900</p>
+                    <button onclick="agregarAlCarrito(107)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera de abeto</p>
+                        <p>Arco de arce</p>
+                        <p>Clavijero de Acero inoxidable</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Cello guarneri</h1>
+                        <img src="../MEDIA/cuerdas/Cello guarneri.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 60,500</p>
+                    <button onclick="agregarAlCarrito(108)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera de pino</p>
+                        <p>Arco de arce </p>
+                        <p>Brea incluida </p>
+                    </details>
+                </article>
+            </section>
+        </section>
+    </main>
+    <!-- FOOTER DE LA PAGINA -->
+    <footer>
+        <p>&copy; 2025 PAROLLIS - Proyecto de Programación Web.</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </footer>
+</body>
+</html>

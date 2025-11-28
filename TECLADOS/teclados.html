@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="../MEDIA/LOGO.png">
+    <script src="../JAVASCRIPT/script.js"></script>
+    <title>TECLADOS</title>
+</head>
+<body>
+    <!-- HEADER DE LA PAGINA -->
+    <header>
+        <div class="HEADER-LOGO">
+            <a href="../index.html">
+                <img src="../MEDIA/LOGO.png" alt="LOGO" class="LOGO">
+            </a>
+        </div>
+        <div class="HEADER-TEXT">
+            <H1>PARELLIS</H1>
+            <P>TIENDA DE INSTRUMENTOS MUSICALES</P>
+        </div>
+    </header>
+
+    <button class="BTN-MENU" onclick="toggleMenu()">☰ MENÚ</button>    
+    
+    <nav id = "menu-principal">
+        <li><a href="../index.html">INICIO</a></li>
+        <li><a href="../CUERDAS/cuerdas.html">CUERDAS</a></li>
+        <li><a href="../ALIENTOS/alientos.html">ALIENTOS</a></li>
+        <li><a href="../TECLADOS/teclados.html">TECLADOS</a></li>
+        <li><a href="../PERCUSIONES/percusiones.html">PERCUSIONES</a></li>
+        <li><a href="../ARTISTAS/artistas.html">ARTISTAS</a></li>
+        <a href="../CARRITO/carrito.html">
+            <img src="../MEDIA/ICONS/CARRITO.png" alt="CARRITO" class="ICONO">
+        </a>
+    </nav>
+    <!-- MAIN DE LA PAGINA -->
+    <main>
+        <section class="CONTENIDO">
+            <section class="CONTENIDO-INTRO">
+                <h2 class="typing-text">TECLADOS DESTACADOS</h2>
+                <p>Explora nuestra selección de teclados, desde pianos digitales hasta sintetizadores, ideales para músicos de todos los niveles.</p>
+            </section>
+            <figure>
+                <img src="../MEDIA/index/TECLADOS.jpg" alt="INSTRUMENTOS DE TECLADOS" class="IMAGEN-DESTACADA">
+                <h2 class="TEXTO-DESTACADA">TECLADOS</h2>
+            </figure>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>Donner DP‑10 Teclado plegable</h1>
+                        <img src="../MEDIA/teclados/Donner DP‑10 Teclado plegable.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 5,840</p>
+                    <button onclick="agregarAlCarrito(301)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>61 teclas, tamaño compacto y plegable para transporte fácil.</p>
+                        <p>Ligero, ideal para viajar o espacios pequeños.</p>
+                        <p>Incluye altavoces internos, también entrada para auriculares.</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Teclado Yamaha </h1>
+                        <img src="../MEDIA/teclados/Teclado Yamaha.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 6,925</p>
+                    <button onclick="agregarAlCarrito(302)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>61 teclas de tamaño estándar, sensible al tacto.</p>
+                        <p>Diseño portátil, para practicar en casa o para producción ligera.</p>
+                        <p>Conexion USB para cambios de presets y grabacion casera</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Yamaha P‑143B Piano Digital</h1>
+                        <img src="../MEDIA/teclados/Yamaha P-143B.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 13,199</p>
+                    <button onclick="agregarAlCarrito(303)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>88 teclas con acción tipo martillo (“graded hammer”), lo que simula un piano acústico.</p>
+                        <p>Sonidos realistas de piano (entrada, ideal para estudio y práctica).</p>
+                        <p>Drivers de sonidos avanzados para conexion MIDI o grabacion a traves de mixer</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Casio Celviano AP‑270BK</h1>
+                        <img src="../MEDIA/teclados/Casio Celviano.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 27,299</p>
+                    <button onclick="agregarAlCarrito(304)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>88 teclas con acción de martillo (para sensación más parecida a piano acústico).</p>
+                        <p>Altavoces integrados potentes para buena proyección de sonido.</p>
+                        <p>Tarjeta de sonido para grabacion de alta calidad via MIDI,ademas de simulacion de instrumentos</p>
+                    </details>
+                </article>
+            </section>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>Nord Piano 6</h1>
+                        <img src="../MEDIA/teclados/Nord Piano 6.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 78,897</p>
+                    <button onclick="agregarAlCarrito(305)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>88 teclas con acción de piano (weighted) para una sensación más realista.</p>
+                        <p>Motor de sonido “Piano” muy avanzado, con capas y muestras muy expresivas.</p>
+                        <p>Gran capacidad de control (pads, efectos, splits), pensado para uso en escenario.</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Casio Celviano GP‑510BP Grand Hybrid</h1>
+                        <img src="../MEDIA/teclados/casio celviano gp510.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 137,711</p>
+                    <button onclick="agregarAlCarrito(306)" class="BOTON-COMPRAR">COMPRAR</button>        
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Tecnología híbrida: combina acción de martillo con muestreo digital, recreando un piano de cola real.</p>
+                        <p>Altavoces internos potentes para buen volumen y presencia sonora</p>
+                        <p>Conectividad avanzada: entrada/ salida de audio, MIDI, probablemente USB, para grabación y producción.</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Moog Model 10 (edición limitada)</h1>
+                        <img src="../MEDIA/teclados/moog model 10.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 329,000</p>
+                    <button onclick="agregarAlCarrito(307)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Modular analógico con 11 módulos inspirados en los sintetizadores antiguos de Moog.</p>
+                        <p>Tres osciladores (serie 900) para generar señales muy ricas</p>
+                        <p>Filtro “907” clásico de Moog, con mucho carácter “vintage”</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Buchla 200e – System 7</h1>
+                        <img src="../MEDIA/teclados/buchla.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 500,000</p>
+                    <button onclick="agregarAlCarrito(308)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>18 paneles (módulos) incluidos en un gabinete 201e-18.</p>
+                        <p>Sistema modular analógico con módulos como osciladores complejos, enrutador de señales, generador de funciones, filtros, etc</p>
+                        <p>Integración MIDI + control por voltaje (CV), posibilidad de guardar parches (configuraciones) en memoria</p>
+                    </details>
+                </article>
+            </section>
+        </section>
+    </main>
+    <!-- FOOTER DE LA PAGINA -->
+    <footer>
+        <p>&copy; 2025 PAROLLIS - Proyecto de Programación Web.</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </footer>
+</body>
+</html>

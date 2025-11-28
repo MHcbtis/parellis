@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="../MEDIA/LOGO.png">
+    <script src="../JAVASCRIPT/script.js"></script>
+    <title>PERCUSIONES</title>
+</head>
+<body>
+    <header>
+        <div class="HEADER-LOGO">
+            <a href="../index.html">
+                <img src="../MEDIA/LOGO.png" alt="LOGO" class="LOGO">
+            </a>
+        </div>
+        <div class="HEADER-TEXT">
+            <H1>PARELLIS</H1>
+            <P>TIENDA DE INSTRUMENTOS MUSICALES</P>
+        </div>
+    </header>
+
+    <button class="BTN-MENU" onclick="toggleMenu()">☰ MENÚ</button>    
+    
+    <nav id = "menu-principal">
+        <li><a href="../index.html">INICIO</a></li>
+        <li><a href="../CUERDAS/cuerdas.html">CUERDAS</a></li>
+        <li><a href="../ALIENTOS/alientos.html">ALIENTOS</a></li>
+        <li><a href="../TECLADOS/teclados.html">TECLADOS</a></li>
+        <li><a href="../PERCUSIONES/percusiones.html">PERCUSIONES</a></li>
+        <li><a href="../ARTISTAS/artistas.html">ARTISTAS</a></li>
+        <a href="../CARRITO/carrito.html">
+            <img src="../MEDIA/ICONS/CARRITO.png" alt="CARRITO" class="ICONO">
+        </a>
+    </nav>
+    <main>
+        <section class="CONTENIDO">
+            <section class="CONTENIDO-INTRO">
+                <h2 class="typing-text">PERCUSIONES DESTACADAS</h2>
+                <p>Explora nuestra selección de instrumentos de percusión, desde baterías completas hasta tambores y accesorios, perfectos para cualquier estilo musical.</p>
+            </section>
+            <figure>
+                <img src="../MEDIA/index/PERCUSIONES.jpg" alt="INSTRUMENTOS DE PERCUSIONES" class="IMAGEN-DESTACADA">
+                <h2 class="TEXTO-DESTACADA">PERCUSIONES</h2>            
+            </figure>
+            <section class="ARTICULOS">
+                <article class="PRODUCTO">
+                    <h1>CAJÓN PERUANO STUDIO</h1>
+                        <img src="../MEDIA/percusiones/cajon peruano.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $1,800</p>
+                    <button onclick="agregarAlCarrito(401)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Cuerpo: Madera de Moena sólida</p>
+                        <p>Acabado: Barniz natural mate</p>
+                        <p>Sistema: Tapa atornillada ajustable</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>BONGOS SERIE MATADOR</h1>
+                        <img src="../MEDIA/percusiones/bongos serie matador.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $5,200</p>
+                    <button onclick="agregarAlCarrito(402)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Vasos: Roble del Siam secado al horno</p>
+                        <p>Parches: Cuero natural sin curtir</p>
+                        <p>Aros: Tradicionales de acero cromado</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>TIMBALES TITO PUENTE</h1>
+                        <img src="../MEDIA/percusiones/timbales tito puente.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $14,500</p>
+                    <button onclick="agregarAlCarrito(403)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Material: Acero inoxidable de 14" y 15"</p>
+                        <p>Soporte: Base reclinable de uso rudo</p>
+                        <p>Incluye: Cencerro y porta baquetas</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>SET DE CONGAS GALAXY</h1>
+                        <img src="../MEDIA/percusiones/set de congas galaxy.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $28,900</p>
+                    <button onclick="agregarAlCarrito(404)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Construcción: Fibra de vidrio con refuerzo de Kevlar</p>
+                        <p>Medidas: Quinto 11" y Conga 11-3/4"</p>
+                        <p>Protección: Aros Comfort Curve II</p>
+                    </details>
+                </article>
+            </section>
+            <section class="ARTICULOS">
+                <article class="PRODUCTO">
+                    <h1>BATERÍA YAMAHA STAGE</h1>
+                        <img src="../MEDIA/percusiones/yamaha stage.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $45,000</p>
+                    <button onclick="agregarAlCarrito(405)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Cascos: 100% Abedul (Birch) de 6 capas</p>
+                        <p>Configuración: 5 piezas con hardware incluido</p>
+                        <p>Montaje: Sistema YESS para sustain</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>VIBRÁFONO CONCIERTO</h1>
+                        <img src="../MEDIA/percusiones/vibrafono.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $120,000</p>
+                    <button onclick="agregarAlCarrito(406)" class="BOTON-COMPRAR">COMPRAR</button>            
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Motor: Velocidad variable 25-150 rpm</p>
+                        <p>Teclas: Aluminio anodizado oro mate</p>
+                        <p>Rango: 3 Octavas (F3-F6)</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>MARIMBA SINFÓNICA 5.0</h1>
+                        <img src="../MEDIA/percusiones/marimba sinfonica.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $290,000</p>
+                    <button onclick="agregarAlCarrito(407)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera: Palisandro de Honduras seleccionado</p>
+                        <p>Resonadores: Sistema Tunable de Aluminio</p>
+                        <p>Estructura: Marco Voyager ajustable hidráulico</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>DW COLLECTOR'S EXOTIC</h1>
+                        <img src="../MEDIA/percusiones/dw collector.png" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO $500,000</p>
+                    <button onclick="agregarAlCarrito(408)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera: Koa Hawaiana "Private Reserve"</p>
+                        <p>Herrajes: Bañados en Oro puro de 24k</p>
+                        <p>Set: 9 Piezas personalizadas a mano</p>
+                    </details>
+                </article>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 PAROLLIS - Proyecto de Programación Web.</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </footer>
+</body>
+</html>

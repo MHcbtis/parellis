@@ -1,0 +1,622 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+
+/* --- GLOBALES --- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: darkslategrey;
+    min-height: 100vh;
+    display: flex;
+    flex-grow: 1;
+    flex-direction: column;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    color: white;
+}
+
+/* --- HEADER Y NAVEGACION --- */
+header {
+    background-color: gainsboro;
+    padding: 10px 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: left;
+    font-family: "BBH Sans Bogle", sans-serif;
+}
+
+.LOGO {
+    height: 100px;
+    width: auto;
+    mix-blend-mode: normal;
+}
+
+nav {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    font-size: 25px;
+    background-color: #1C1C1C;
+    text-align: center;
+    font-family: "BBH Sans Bogle", sans-serif;
+}
+
+nav :hover {
+    color: lightyellow;
+}
+
+.BTN-MENU {
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    display: none;
+}
+
+/* --- CONTENIDO PRINCIPAL Y SECCIONES --- */
+main {
+    flex-grow: 1;
+    grid-row: 10fr;
+    max-width: 1500px;
+    width: 95%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    display: block;
+    background-color: white;
+    box-shadow: 0 4px 8px black;
+}
+
+.CONTENIDO {
+    justify-content: space-between;
+    flex-wrap: nowrap;
+}
+
+.CONTENIDO-INTRO {
+    padding: 20px;
+}
+
+.CONTENIDO-SECCIONES {
+    background-color: rgb(228, 226, 226);
+    max-width: 100%;
+    width: 100%;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.CONTENIDO-INFORMACION {
+    padding: 20px;
+    font-size: 20px;
+}
+
+.DEFINICION {
+    color: white;
+    background-color: darkgoldenrod;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.DEFINICION dt {
+    font-style: italic;
+    font-size: 28px;
+}
+
+.DEFINICION + .DEFINICION {
+    margin-top: 20px;
+}
+
+.IMAGEN-INDEX {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    margin: 0 auto;
+    display: block;
+    max-height: 50%;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.SECCION-VIDEO {
+    background-color: darkcyan;
+}
+
+.VIDEO {
+    padding: 20px;
+    align-self: center;
+    width: 100%;
+    height: 315px;
+    min-width: 90%;
+    border-radius: 20px;
+}
+
+.CONTENIDO-UBICACION {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: white;
+    background-color: rgb(32, 54, 54);
+    padding: 15px;
+}
+
+.MAPA {
+    width: 100%;
+    height: 400px;
+    border-style: none;
+    border-radius: 20px;
+}
+
+.IMAGEN-DESTACADA {
+    filter: grayscale(0.8) blur(5px);
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.TEXTO-DESTACADA {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 3rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px black;
+    z-index: 10;
+    text-align: center;
+}
+
+/* --- PRODUCTOS Y TIENDA --- */
+.ARTICULOS {
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.PRODUCTO {
+    flex-basis: 300px;
+    flex-grow: 1;
+    color: white;
+    background-color: darkslategray;
+    padding: 20px;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+.IMAGEN-PRODUCTO {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* --- PAGINA ARTISTAS --- */
+.DISEÑO-ARTISTAS {
+    background-color: lightgray;
+    padding-bottom: 10px;
+}
+
+.FOTO-ARTISTA {
+    width: 50%;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.CONTENIDO-ARTISTAS {
+    padding: 10px;
+    background-color: gray;
+}
+
+.ARTISTA1 {
+    margin: 20px;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.ARTISTA2 {
+    margin: 20px;
+    background-color: saddlebrown;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.ARTISTA3 {
+    margin: 20px;
+    background-color: purple;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.ARTISTA4 {
+    margin: 20px;
+    background-color: red;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.INFO-ARTISTA {
+    align-items: center;
+    align-content: center;
+    display: flex;
+}
+
+.INFO-ARTISTA p {
+    padding: 10px;
+}
+
+.CONTENIDO-TABLA-ARTISTAS {
+    align-items: center;
+    align-content: center;
+    display: flex;
+}
+
+.TABLA-ARTISTAS {
+    width: 100%; 
+    max-width: 100%;
+    margin: 20px auto;
+    border-collapse: collapse; 
+    border-radius: 10px;
+    overflow: hidden; 
+    background-color: white; 
+    font-family: Arial, sans-serif;
+    align-items: center;
+    align-content: center;
+    display: flex;
+}
+
+.TABLA-ARTISTAS th {
+    background-color: darkslategrey;
+    color: white;
+    padding: 15px 10px;
+    text-align: left;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.TABLA-ARTISTAS td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #D6EAF8;
+    color: #333;
+    text-align: left;
+    vertical-align: top;
+}
+
+.TABLA-ARTISTAS tr:nth-child(even) {
+    background-color: #F4F6F6;
+}
+
+.TABLA-ARTISTAS tr:hover {
+    color: white;
+    background-color: lightseagreen;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.TABLA-ARTISTAS tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* --- CARRITO DE COMPRAS --- */
+.CONTENEDOR-PRINCIPAL {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    color: white;
+}
+
+.TITULO-PAGINA {
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.CONTENEDOR-CARRITO {
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.TABLA-CARRITO {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.TABLA-CARRITO th, 
+.TABLA-CARRITO td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.FILA-ENCABEZADO {
+    background-color: #333;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.TABLA-CARRITO button {
+    background-color: orange;
+    border: none;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 5px;
+}
+
+.TABLA-CARRITO button:hover {
+    background-color: darkorange;
+    color: white;
+}
+
+.RESUMEN-TOTAL {
+    text-align: right;
+    font-size: 1.5rem;
+    margin: 20px 0;
+    font-weight: bold;
+    color: white;
+    padding-right: 20px;
+}
+
+.BOTON-COMPRA {
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    font-weight: bold;
+    box-shadow: 0 4px 0 lightgreen;
+}
+
+.BOTON-VACIAR:hover {
+    background-color: seagreen;
+}
+
+.BOTON-VACIAR:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+/* --- COMPONENTES Y UTILIDADES --- */
+.btn-resaltar {
+    background-color: #FFD700;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1em;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.btn-resaltar:hover {
+    transform: scale(1.05);
+    background-color: #ffea00;
+}
+
+.texto-resaltado {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    padding: 2px 5px;
+    border-radius: 4px;
+    box-shadow: 0 0 5px yellow;
+}
+
+.texto-resaltado {
+    background-color: yellow;
+    color: black;
+    font-weight: bold;
+    padding: 2px 4px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.BOTON-COMPRAR {
+    background-color: orange;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1.1em;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.carousel {
+    position: relative;
+    overflow: hidden;
+    width: 70%;
+    margin: auto;
+    border: 5px solid #c72c3b;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.carousel .slides {
+    display: flex;
+    transition: transform 0.5s ease;
+}
+
+.carousel .slide {
+    min-width: 100%;
+}
+
+.carousel img {
+    width: 100%; 
+    height: auto;
+    display: block;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.button {
+    background-color: #c72c3b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.button:hover {
+    background-color: #a02026;
+}
+
+@keyframes typewriter {
+    from { width: 0; }
+    to { width: 100%; }
+}
+
+@keyframes blink-caret {
+    from, to { border-color: transparent; }
+    50% { border-color: orange; }
+}
+
+.typing-text {
+    white-space: nowrap;
+    overflow: hidden; 
+    border-right: 0.15em solid orange; 
+    width: fit-content;
+    animation: typewriter 4s steps(40) forwards, blink-caret 0.75s step-end infinite 4s; 
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        padding: 0;
+        width: 100%;
+        font-size: 25px;
+    }
+
+    nav.activo {
+        display: flex;
+        animation: desplegar 0.5 ease;
+    }
+
+    nav li, nav > a {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+        padding: 15px 0;
+    }
+
+    nav li a {
+        display: block;
+        width: 100%;
+    }
+
+    .BTN-MENU {
+        display: block;
+    }
+
+    @keyframes desplegar {
+        from {
+            opacity: 0;
+            transform: translateY(-10px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .TEXTO-DESTACADA {
+        display: none;
+    }
+
+    .CONTENEDOR-CARRITO {
+        padding: 10px;
+        overflow-x: auto;
+    }
+    
+    .TABLA-CARRITO {
+        min-width: 600px;
+    }
+
+    .INFO-ARTISTA {
+        display: grid;
+    }
+
+    .INFO-ARTISTA p {
+        padding: 20px;
+    }
+
+    .FOTO-ARTISTA {
+        width: 100%;
+        height: 100%;
+    }
+
+    .TABLA-ARTISTAS {
+        font-size: 14px;
+        margin: 10px 0;
+    }
+}

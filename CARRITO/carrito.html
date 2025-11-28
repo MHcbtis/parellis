@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="../MEDIA/LOGO.png">
+    <script src="../JAVASCRIPT/script.js"></script>
+    <title>CARRITO</title>
+</head>
+<body>
+    <header>
+        <div class="HEADER-LOGO">
+            <a href="../index.html"><img src="../MEDIA/LOGO.png" alt="LOGO" class="LOGO"></a>
+        </div>
+        <div class="HEADER-TEXT">
+            <h1>PARELLIS</h1>
+            <p>TU COMPRA</p>
+        </div>
+    </header>
+
+    <button class="BTN-MENU" onclick="toggleMenu()">☰ MENÚ</button>    
+    
+    <nav id = "menu-principal">
+        <li><a href="../index.html">INICIO</a></li>
+        <li><a href="../CUERDAS/cuerdas.html">CUERDAS</a></li>
+        <li><a href="../ALIENTOS/alientos.html">ALIENTOS</a></li>
+        <li><a href="../TECLADOS/teclados.html">TECLADOS</a></li>
+        <li><a href="../PERCUSIONES/percusiones.html">PERCUSIONES</a></li>
+        <li><a href="../ARTISTAS/artistas.html">ARTISTAS</a></li>
+        <li><a href="carrito.html">CARRITO</a></li>
+    </nav>
+
+    <main class="CONTENEDOR-PRINCIPAL">
+        <h1 class="TITULO-PAGINA">Carrito de Compras</h1>
+        
+        <div id="carrito" class="CONTENEDOR-CARRITO">
+            <table id="tablaCarrito" class="TABLA-CARRITO">
+                <thead>
+                    <tr class="FILA-ENCABEZADO">
+                        <th>Producto</th>
+                        <th>Precio</th>
+                        <th>Cantidad</th>
+                        <th>Subtotal</th>
+                        <th>Eliminar</th>
+                    </tr>
+                </thead>
+                <tbody id="itemsCarrito" class="CUERPO-TABLA">
+                    </tbody>
+            </table>
+            
+            <div class="RESUMEN-TOTAL">
+                <h3>Total: $<span id="total">0.00</span></h3>
+            </div>
+            
+            <button id="comprarCarrito" class="BOTON-COMPRA">COMPRAR</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 PAROLLIS</p>
+    </footer>
+</body>
+</html>

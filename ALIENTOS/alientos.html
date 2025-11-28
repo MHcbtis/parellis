@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../CSS/styles.css">
+    <link rel="icon" href="../MEDIA/LOGO.png">
+    <script src="../JAVASCRIPT/script.js"></script>
+    <title>ALIENTOS</title>
+</head>
+<body>
+    <!-- HEADER DE LA PAGINA -->
+    <header>
+        <div class="HEADER-LOGO">
+            <a href="../index.html">
+                <img src="../MEDIA/LOGO.png" alt="LOGO" class="LOGO">
+            </a>
+        </div>
+        <div class="HEADER-TEXT">
+            <H1>PARELLIS</H1>
+            <P>TIENDA DE INSTRUMENTOS MUSICALES</P>
+        </div>
+    </header>
+
+    <button class="BTN-MENU" onclick="toggleMenu()">☰ MENÚ</button>    
+    
+    <nav id = "menu-principal">
+        <li><a href="../index.html">INICIO</a></li>
+        <li><a href="../CUERDAS/cuerdas.html">CUERDAS</a></li>
+        <li><a href="../ALIENTOS/alientos.html">ALIENTOS</a></li>
+        <li><a href="../TECLADOS/teclados.html">TECLADOS</a></li>
+        <li><a href="../PERCUSIONES/percusiones.html">PERCUSIONES</a></li>
+        <li><a href="../ARTISTAS/artistas.html">ARTISTAS</a></li>
+        <a href="../CARRITO/carrito.html">
+            <img src="../MEDIA/ICONS/CARRITO.png" alt="CARRITO" class="ICONO">
+        </a>
+    </nav>
+    <!-- MAIN DE LA PAGINA -->
+    <main>
+        <section class="CONTENIDO">
+            <section class="CONTENIDO-INTRO">
+                <h2 class="typing-text">ALIENTOS DESTACADOS</h2>
+                <p>Explora nuestra selección de instrumentos de viento, desde flautas hasta saxofones, ideales para músicos de todos los niveles.</p>
+            </section>
+            <figure>
+                <img src="../MEDIA/index/ALIENTOS.jpg" alt="INSTRUMENTOS DE ALIENTOS" class="IMAGEN-DESTACADA">
+                <h2 class="TEXTO-DESTACADA">ALIENTOS</h2>
+            </figure>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>Flauta transversal Yamaha</h1>
+                        <img src="../MEDIA/alientos/flauta_transversal_yamaha_YFL222.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 10,000</p>
+                    <button onclick="agregarAlCarrito(201)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>LLaves cubiertas de una capa de acero inoxidable</p>
+                        <p>Llaves completamente lubricadas para una larga duracion</p>
+                        <p>Incluye estuche con trapo limpiador</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Saxofon tenor Yamaha</h1>
+                        <img src="../MEDIA/alientos/Saxofon alto yamaha.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 19,590 </p>
+                    <button onclick="agregarAlCarrito(202)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p></p>
+                        <p>DETALLE</p>
+                        <p>DETALLE</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Clarinete Buffet crampon </h1>
+                        <img src="../MEDIA/alientos/clarinete buffet crampton.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 60,890</p>
+                    <button onclick="agregarAlCarrito(203)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Madera de ebano a lo largo de todo el cuerpo</p>
+                        <p>Laves con recubrimiento de plata</p>
+                        <p>Estuche aislado totalmente de caidas y golpes</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Trompeta Adams</h1>
+                        <img src="../MEDIA/alientos/Trompeta adams.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 55,600</p>
+                    <button onclick="agregarAlCarrito(204)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Instrumento hecho completamente en bronce</p>
+                        <p>Pistones lubricados desde fabrica con un año de duracion garantizada</p>
+                        <p>Escala adpatada para conciertos sinfonicos</p>
+                    </details>
+                </article>
+            </section>
+            <section class="ARTICULOS">
+                <!-- ARTICULOS -->
+                <article class="PRODUCTO">
+                    <h1>trombon Getzen</h1>
+                        <img src="../MEDIA/alientos/Trombon Getzen.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 73,500</p>
+                    <button onclick="agregarAlCarrito(205)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Instrumento hecho completamente de bronce</p>
+                        <p>Slide totalmente calibrado, sensacion suave a la hora de tocar</p>
+                        <p>Sonido certificado para estudio</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Oboe Fox</h1>
+                        <img src="../MEDIA/alientos/Oboe fox.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 100,350</p>
+                    <button onclick="agregarAlCarrito(206)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Cuerpo enteramente de granadilla reposada un año</p>
+                        <p>LLaves de acero con recubrimiento de plata </p>
+                        <p>Sellado completamente por corchos</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Tuba Yamaha</h1>
+                        <img src="../MEDIA/alientos/tuba yamaha. jpg.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 40,900</p>
+                    <button onclick="agregarAlCarrito(207)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>Cuenta con 4 pistones frontales</p>
+                        <p>Cuerp hecho de laton amarillo</p>
+                        <p>Boquilla: BB-67C4</p>
+                    </details>
+                </article>
+
+                <article class="PRODUCTO">
+                    <h1>Fagot Heckel</h1>
+                        <img src="../MEDIA/alientos/fagot heckel.jpg" alt="ARTICULO-1" class="IMAGEN-PRODUCTO">
+                    <p>PRECIO 734,999</p>
+                    <button onclick="agregarAlCarrito(208)" class="BOTON-COMPRAR">COMPRAR</button>
+                    <details>
+                        <summary>INFORMACION DEL ARTICULO</summary>
+                        <p>cuerpo de arce sazonado del Consejo de largo (pared gruesa)</p>
+                        <p>Las chimeneas del sistema Sistema Heckel</p>
+                        <p>teclas clave Trill F-G, E-F #</p>
+                    </details>
+                </article>
+            </section>
+        </section>
+    </main>
+    <!-- FOOTER DE LA PAGINA -->
+    <footer>
+        <p>&copy; 2025 PAROLLIS - Proyecto de Programación Web.</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </footer>
+</body>
+</html>
